@@ -1,0 +1,35 @@
+# --- Python environments (never commit) ---
+.venv/
+.venv*/
+venv/
+env/
+
+# --- Secrets (never commit) ---
+.env
+.streamlit/secrets.toml
+*.key
+
+# --- Python build / cache files ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# --- Generated results ---
+outputs/*
+!outputs/.gitkeep
+
+# --- Full downloaded datasets (too large; see dataset/SOURCE.md to re-download) ---
+# The small demo subset in dataset/sample_images and dataset/reference_data IS committed.
+dataset/bbbc039/
+dataset/bbbc041/
+dataset/**/*.zip
+
+# --- Editor / OS clutter ---
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# --- Segmentation experiment: cached predicted masks and downloaded model weights (regenerable) ---
+experiments/segmentation_comparison/cache/

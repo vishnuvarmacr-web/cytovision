@@ -1,0 +1,20 @@
+# CYTOVISION — core requirements (classical computer vision pipeline + dashboard)
+# Versions are the ones already installed and verified in .venv (Python 3.13.2).
+# Install with:  .venv\Scripts\python.exe -m pip install -r requirements.txt
+
+opencv-python==5.0.0.93   # image I/O, filtering, thresholding, watershed, contours
+numpy==2.5.4              # array maths on images
+scipy==1.18.1             # ndimage: hole filling, local maxima for watershed seeds
+streamlit==1.67.0         # interactive web dashboard
+pandas==3.1.1             # per-cell measurement tables and CSV export
+pillow==13.0.0            # fallback reader for unusual TIFF files
+python-dotenv==1.2.4      # loads optional API key from .env
+altair==6.3.0             # histogram charts in the dashboard (also installed by Streamlit)
+
+# Optional Claude explanation assistant (the app works without an API key)
+anthropic==2.8.0
+
+# Optional AI segmentation (Cellpose) is deliberately NOT listed: see docs/AI_SEGMENTATION.md
+
+# Development / testing
+pytest==9.2.0
